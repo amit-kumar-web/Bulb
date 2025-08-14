@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light Bulb Toggle</title>
+<link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    
+
+<h1> Light Bulb Toggle</h1>
+<div id="bulb" class="bulb">💡</div>
+<button id="toggleBtn">Turn On</button>
+
+<script>
+    const bulb = document.getElementById("bulb");
+    const btn = document.getElementById("toggleBtn");
+    const body = document.body;
+
+    btn.addEventListener("click", () => {
+        bulb.classList.toggle("on");
+        body.classList.toggle("light-mode");
+
+        if (bulb.classList.contains("on")) {
+            btn.textContent = "Turn Off";
+        } else {
+            btn.textContent = "Turn On";
+        }
+    });
+</script>
+
+</body>
+</html>
